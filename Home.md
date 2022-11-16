@@ -1,16 +1,43 @@
-Jikan-ts is a Node.js wrapper of the Jikan API.
+## Installation 
 
-## Features
+```bash
+npm install --save @tutkli/jikan-ts
+```
 
-- Built-in typings based on the [Jikan API Documentation](https://docs.api.jikan.moe/).
+## Basic Example
 
-- Axios Cache to store request results.
+Using a specific client, like AnimeClient:
 
-- Request Logging.
+```js
+import { AnimeClient } from '@tutkli/jikan-ts';
 
-## Featured Demo
+(async () => {
+  const api = new AnimeClient();
 
-[Plast-DB](https://github.com/tutkli/plast-db) is a simple application that uses Jikan-ts to fetch Anime data.
+  await api
+    .getAnimeById(1)
+    .then((jikanResponse) => console.log(jikanResponse.data.title)) // will output "Cowboy Bebob"
+    .catch((error) => console.error(error));
+})();
+```
 
-Live Demo: [tutkli.github.io/plast-db/](https://tutkli.github.io/plast-db/)
+Or, using the JikanClient:
 
+```js
+import { JikanClient } from '@tutkli/jikan-ts';
+
+(async () => {
+  const api = new JikanClient();
+
+  await api.anime
+    .getAnimeById(1)
+    .then((jikanResponse) => console.log(jikanResponse.data.title)) // will output "Cowboy Bebob"
+    .catch((error) => console.error(error));
+})();
+```
+
+## Leave you feedback
+
+- Did you find this project useful? [Leave a ⭐](https://github.com/tutkli/jikan-ts)
+- Found a problem? [Create an issue 🔎](https://github.com/tutkli/jikan-ts/issues)
+- Want to contribute? [Submit a PR 📑](https://github.com/tutkli/jikan-ts/pulls)
