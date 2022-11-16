@@ -1,6 +1,3 @@
-# Jikan-ts
-
-
 Jikan-ts is a Node.js wrapper of the Jikan API.
 
 ## Features
@@ -13,11 +10,7 @@ Jikan-ts is a Node.js wrapper of the Jikan API.
 
 ## Featured Demo
 
-### Plast-DB
-
-Simple application that uses Jikan-ts to fetch Anime data.
+[Plast-DB](https://github.com/tutkli/plast-db) is a simple application that uses Jikan-ts to fetch Anime data.
 
 Live Demo: [tutkli.github.io/plast-db/](https://tutkli.github.io/plast-db/)
-
-Github: [https://github.com/tutkli/plast-db](https://github.com/tutkli/plast-db)
 
